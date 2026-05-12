@@ -1,0 +1,84 @@
+:root {
+  --p-grid-cols: 1;
+  --p-grid-rows: 1;
+}
+
+/* @keyframes ws-popupBlock {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.ws-popupBlocks {
+  animation-name: ws-popupBlock;
+  animation-timing-function: ease-in;
+  animation-duration: 400ms;
+  animation-delay: 400ms;
+  animation-fill-mode: forwards;
+  animation-direction: normal;
+  transform-origin: center;
+  transform-box: fill-box;
+} */
+
+.box_p {
+  background-color: #212121;;
+  /* padding: 10px; */
+}
+
+.grid {
+  display: grid;
+  grid-gap: 0 0;
+  position: relative;
+  margin-top: 50px;
+  /* padding: 2px; */
+  background-color: #212121;;
+  grid-template-rows: repeat(var(--p-grid-rows), 1fr);
+  grid-template-columns: repeat(var(--p-grid-cols), 1fr);
+}
+
+.node {
+  padding: auto;
+  background-color: #212121;
+}
+
+.plus {
+  background-color: #dfe4ea;
+}
+
+.plus-center {
+  background-color: #1dd1a1;
+}
+
+.node-start {
+  background-color: green;
+  transition: ease-in-out 200ms;
+}
+
+.node-finish {
+  background-color: green;
+  transition: ease-in-out 200ms;
+}
+
+.node-wall {
+  background-color: #535c68;
+  transition: all 250ms;
+}
+
+.node-visited {
+  background-color: #c4e538;
+  transition: ease-in-out 100ms;
+}
+
+.node-success {
+  background-color: #00AEAE;
+  transition: ease-in-out 100ms;
+}
+
+.node-danger {
+  background-color: red;
+  transition: ease-in-out 100ms;
+}
+
